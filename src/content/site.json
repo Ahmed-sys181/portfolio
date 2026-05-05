@@ -1,0 +1,166 @@
+{
+  "brand": {
+    "name": "Amin Amara",
+    "tagline": "Black and white visuals with a cinematic edge.",
+    "location": "Sousse, Tunisia",
+    "cta": "Book a shot"
+  },
+  "nav": [
+    { "label": "Intro", "href": "/#intro" },
+    { "label": "Work", "href": "/#work" },
+    { "label": "Services", "href": "/#services" },
+    { "label": "Experience", "href": "/#experience" },
+    { "label": "Clients", "href": "/#clients" },
+    { "label": "Contact", "href": "/#contact" }
+  ],
+  "hero": {
+    "headline": "Monochrome visuals with depth.",
+    "subheadline": "Minimal scenes. Strong contrast. Clean movement.",
+    "primaryCta": "Book a shot",
+    "secondaryCta": "See work"
+  },
+  "stats": [
+    { "label": "Projects", "value": "120+" },
+    { "label": "Turnaround", "value": "72h" },
+    { "label": "Approval", "value": "98%" }
+  ],
+  "services": [
+    {
+      "title": "Photography",
+      "desc": "Portraits, campaigns, and product frames shaped with strong lighting, clear composition, and a monochrome finish."
+    },
+    {
+      "title": "Videography",
+      "desc": "Short-form and brand films with smooth camera movement, sculpted scenes, and cinematic pacing."
+    },
+    {
+      "title": "Video editing",
+      "desc": "Clean edits, rhythm, sound design, and motion polish for social ads, launches, and reels."
+    }
+  ],
+  "experience": [
+    {
+      "title": "Commercial campaigns",
+      "desc": "Visual systems for brands that need a premium, unified look across ads, landing pages, and social." 
+      ,"gallery": [
+        { "title": "Campaign Still 01", "src": "/work/photo-1.svg", "tag": "Campaign" },
+        { "title": "Campaign Still 02", "src": "/work/photo-3.svg", "tag": "Campaign" },
+        { "title": "Campaign Still 03", "src": "/work/photo-5.svg", "tag": "Campaign" },
+        { "title": "Campaign Still 04", "src": "/work/photo-4.svg", "tag": "Campaign" }
+      ]
+    },
+    {
+      "title": "Portrait direction",
+      "desc": "Editorial portraits with posing guidance, light control, and a consistent black-and-white aesthetic."
+      ,"gallery": [
+        { "title": "Portrait Still 01", "src": "/work/photo-2.svg", "tag": "Portrait" },
+        { "title": "Portrait Still 02", "src": "/work/photo-6.svg", "tag": "Portrait" },
+        { "title": "Portrait Still 03", "src": "/work/photo-1.svg", "tag": "Portrait" }
+      ]
+    },
+    {
+      "title": "Motion post-production",
+      "desc": "Editing, pacing, and finishing for clean delivery across brand films, reels, and teaser cuts."
+      ,"gallery": [
+        { "title": "Motion Still 01", "src": "/work/photo-5.svg", "tag": "Motion" },
+        { "title": "Motion Still 02", "src": "/work/photo-4.svg", "tag": "Motion" },
+        { "title": "Motion Still 03", "src": "/work/photo-3.svg", "tag": "Motion" }
+      ]
+    }
+  ],
+  "clients": [
+    {
+      "title": "Businesses",
+      "desc": "Product brands, studios, and service companies."
+      ,"gallery": [
+        { "title": "Business Still 01", "src": "/work/photo-1.svg", "tag": "Business" },
+        { "title": "Business Still 02", "src": "/work/photo-3.svg", "tag": "Business" },
+        { "title": "Business Still 03", "src": "/work/photo-5.svg", "tag": "Business" }
+      ]
+    },
+    {
+      "title": "Associations",
+      "desc": "Community groups, institutions, and event teams."
+      ,"gallery": [
+        { "title": "Association Still 01", "src": "/work/photo-4.svg", "tag": "Association" },
+        { "title": "Association Still 02", "src": "/work/photo-1.svg", "tag": "Association" },
+        { "title": "Association Still 03", "src": "/work/photo-6.svg", "tag": "Association" }
+      ]
+    },
+    {
+      "title": "People",
+      "desc": "Founders, artists, and professionals needing portrait work."
+      ,"gallery": [
+        { "title": "People Still 01", "src": "/work/photo-2.svg", "tag": "People" },
+        { "title": "People Still 02", "src": "/work/photo-6.svg", "tag": "People" },
+        { "title": "People Still 03", "src": "/work/photo-4.svg", "tag": "People" }
+      ]
+    },
+    {
+      "title": "Influencers",
+      "desc": "Creators who want sharper visuals for their personal brand."
+      ,"gallery": [
+        { "title": "Influencer Still 01", "src": "/work/photo-5.svg", "tag": "Influencer" },
+        { "title": "Influencer Still 02", "src": "/work/photo-2.svg", "tag": "Influencer" },
+        { "title": "Influencer Still 03", "src": "/work/photo-3.svg", "tag": "Influencer" }
+      ]
+    }
+  ],
+  "process": [
+    {
+      "title": "Brief",
+      "desc": "Align on the mood and use case."
+    },
+    {
+      "title": "Build",
+      "desc": "Light, frame, and shape the scene."
+    },
+    {
+      "title": "Shoot",
+      "desc": "Capture the strongest frames fast."
+    },
+    {
+      "title": "Deliver",
+      "desc": "Polished assets, ready to publish."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Lina Ajmi",
+      "role": "Marketing Lead, Sahar Labs",
+      "quote": "Amin translated our brand into visuals that finally feel premium. Engagement jumped immediately."
+    },
+    {
+      "name": "Karim Benali",
+      "role": "Founder, Northwave Studio",
+      "quote": "Crisp direction, fast turnaround, and a real eye for what sells. We will book again."
+    },
+    {
+      "name": "Nour Helal",
+      "role": "Brand Manager, Futura Cosmetics",
+      "quote": "The portraits and product shots look like a global campaign. Exactly the futuristic vibe we wanted."
+    }
+  ],
+  "contact": {
+    "headline": "Need the look?",
+    "subheadline": "Send the basics. I’ll send back a direction.",
+    "email": "hello@aminamara.com",
+    "phone": "+216 20 123 456",
+    "instagram": "https://instagram.com/aminamara",
+    "whatsapp": "21620123456"
+  },
+  "work": {
+    "photos": [
+      { "title": "Neon Retail Campaign", "src": "/work/photo-1.svg", "tag": "Commercial" },
+      { "title": "Founder Portrait Series", "src": "/work/photo-2.svg", "tag": "Portrait" },
+      { "title": "Luxury Product Set", "src": "/work/photo-3.svg", "tag": "Product" },
+      { "title": "Night City Editorial", "src": "/work/photo-4.svg", "tag": "Editorial" },
+      { "title": "Tech Brand Lifestyle", "src": "/work/photo-5.svg", "tag": "Commercial" },
+      { "title": "Studio Portrait Glow", "src": "/work/photo-6.svg", "tag": "Portrait" }
+    ],
+    "videos": [
+      { "title": "Launch Film Cut", "src": "/work/video-1.mp4", "tag": "Brand Film" },
+      { "title": "Product Teaser Edit", "src": "/work/video-2.mp4", "tag": "Social Ads" }
+    ]
+  }
+}
